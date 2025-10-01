@@ -1,0 +1,16 @@
+﻿@model atv_contador.Models.ContadorModel
+
+@{
+    ViewData["Title"] = "Contador de Cliques";
+}
+
+<div style="text-align:center; margin-top: 50px;">
+    <h1>Contador de Cliques</h1>
+    <h2>@Model.Cliques</h2>
+
+    <form asp-action="Contar" method="post">
+        <button type="submit" class="btn btn-primary" style="padding:10px 20px; font-size:18px;">
+            Clique para Contar
+        </button>
+    </form>
+</div>
